@@ -83,7 +83,7 @@ const stats = [
     ${label(x,532,value,28,'#ebf3ff',strong)}
   </g>`
 }).join('\n')
-const banner = readFileSync('assets/profile.svg','utf8')
+const banner = readFileSync('assets/banner.svg','utf8')
 const placeholder = /<!-- stats -->[\s\S]*?<!-- \/stats -->/
 assert(placeholder.test(banner))
 const hero = banner.replace(placeholder, `<!-- stats -->
@@ -159,7 +159,7 @@ const activity = panel(`${totalContributions} contributions in the last year`, '
     <path d="M40 336H960" stroke="#222e46"/>`, `${active.length} active days    ·    Longest streak of ${longest} days    ·    Busiest day with ${peak} contributions`)
 
 // Avoid date-only commits. Rebuild at least once a week as the calendar moves.
-const cards = {profile:hero, languages:technology, activity}
+const cards = {banner:hero, languages:technology, activity}
 const withoutDate = s => s.replace(/\b\d{2} [a-z]{3} \d{4}\b/gi, '')
 const weekStart = weeks.at(-1).contributionDays[0].date
 const marker = `<!-- Week of ${weekStart} -->`

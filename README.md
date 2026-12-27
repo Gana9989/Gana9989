@@ -1,7 +1,5 @@
-<p align="center"><sub>WOW PROFILE · GANA9989 · LIVE</sub></p>
-
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg?v=2"><img src="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg?v=2" width="100%" alt="Hello, world. I'm J.Gana Sai Surya, also known as Gana9989. I code in C++, Java and TypeScript." /></a>
+  <a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/banner.svg"><img src="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/banner.svg" width="100%" alt="Hello, world. I'm J.Gana Sai Surya, also known as Gana9989. I code in C++, Java and TypeScript." /></a>
 </p>
 
 <p align="center">
