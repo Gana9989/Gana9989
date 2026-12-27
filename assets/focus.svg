@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="342" viewBox="0 0 1000 342" role="img" aria-labelledby="title">
+<title id="title">Data science, algorithms and full-stack development</title>
+<style>
+  .number { font-size: 34px; font-weight: bold; fill: #8daaff }
+  .topic { font-size: 21px; font-weight: bold; fill: #e9f0ff }
+  .tool { font-size: 16px; fill: #aabbd5 }
+  .rule { stroke: #303950 }
+  @media (prefers-reduced-motion:no-preference) {
+    .signal { stroke-dasharray: 5 207; animation: trace 4s ease-in-out infinite }
+    @keyframes trace { from { stroke-dashoffset: 212 } to { stroke-dashoffset: 0 } }
+  }
+</style>
+<rect x="1" y="1" width="998" height="340" rx="23" fill="#080d19" stroke="#363951"/>
+<g font-family="Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+  <text x="40" y="42" font-size="13" letter-spacing="2.6" fill="#a3b6d2" font-weight="bold">CURRENT FOCUS</text>
+  <text x="40" y="84" font-size="26" fill="#e8eefc" font-weight="bold">What I'm working on</text>
+  <path d="M40 111H960" stroke="#34415b" stroke-dasharray="7 14"/>
+  <g transform="translate(44 145)">
+    <text class="number" y="26">01</text>
+    <g transform="translate(202 1)" fill="#8daaff">
+      <path d="M0 28V20H6V28ZM12 28V13H18V28ZM24 28V17H30V28ZM36 28V8H42V28ZM48 28V1H54V28Z" opacity=".35"/>
+      <path d="M2 17L15 9L27 13L39 4L51 -2" stroke="#9eb3ff" fill="none" stroke-width="2"/><circle cx="51" cy="-2" r="3" fill="#ff658e"/>
+    </g>
+    <path class="rule" d="M0 52H260"/><path class="signal" stroke="#809bf9" d="M0 52H210"/>
+    <text class="topic" y="93">Data science</text>
+    <text class="tool" y="127">Python, pandas and NumPy</text>
+    <text class="tool" y="154">for interactive lessons</text>
+  </g>
+  <g transform="translate(371 145)">
+    <text class="number" y="26">02</text>
+    <g transform="translate(205 0)" stroke="#94aaff" stroke-width="1.7" fill="#182848">
+      <path d="M5 24L26 3L47 24M26 3V24" fill="none"/>
+      <circle cx="5" cy="24" r="5"/><circle cx="26" cy="24" r="5"/><circle cx="47" cy="24" r="5"/>
+      <circle cx="26" cy="4" r="5" stroke="#ff6494" fill="#5a2448"/>
+    </g>
+    <path class="rule" d="M0 52H260"/><path class="signal" style="animation-delay:-1s" stroke="#809bf9" d="M0 52H210"/>
+    <text class="topic" y="93">Algorithms</text>
+    <text class="tool" y="127">LeetCode in C++ and</text>
+    <text class="tool" y="154">data structures in Java</text>
+  </g>
+  <g transform="translate(698 145)">
+    <text class="number" y="26">03</text>
+    <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M218 4L205 15L218 26M245 4L258 15L245 26" stroke="#91abff"/>
+      <path d="M236 0L226 30" stroke="#ff6494"/>
+    </g>
+    <path class="rule" d="M0 52H260"/><path class="signal" style="animation-delay:-2s" stroke="#809bf9" d="M0 52H210"/>
+    <text class="topic" y="93">Full-stack apps</text>
+    <text class="tool" y="127">TypeScript and Flask</text>
+    <text class="tool" y="154">for web applications</text>
+  </g>
+</g>
+</svg>

@@ -1,80 +1,65 @@
+<p align="center"><sub>WOW PROFILE · GANA9989 · LIVE</sub></p>
 
-# 💫 About Me:
-
-🔭 I'm currently working on Full Stack Development projects and exploring AI-powered applications.
-
-👯 I'm looking to collaborate on MERN Stack, Python, and AI/ML projects.
-
-🤝 I'm looking for help with Data Structures & Algorithms, Machine Learning, and building scalable applications.
-
-🌱 I'm currently learning Java DSA, Python for Data Science, Machine Learning, and AI Agents & LLMs.
-
-💬 Ask me about Java, Python, C++, JavaScript, MERN Stack, SQL, Git & GitHub, and n8n automation.
-
-⚡ Fun fact: I love turning creative ideas into real-world projects and continuously learning new technologies.
-
----
-
-## 🌐 Socials:
-
-<p align="left">
-  <a href="https://github.com/Gana9989" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/jogi-gana-sai-surya-b6bb36315/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/unlucky_45_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:jogigana18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+<p align="center">
+  <img src="assets/profile.svg" width="100%" alt="Hello, world. I'm J.Gana Sai Surya, also known as Gana9989. I code in C++, Java and TypeScript." />
 </p>
 
----
+<p align="center">
+  <strong>Aspiring data scientist</strong> · Full-stack developer<br>
+  I built <a href="https://datasteps-learn.vercel.app/">DataSteps</a> to show how Python changes data, one line at a time.
+</p>
 
-## 💻 Tech Stack:
+<p align="center">
+  <a href="https://github.com/Gana9989">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/jogi-gana-sai-surya-b6bb36315/">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/Gana_Sai/">LeetCode</a> ·
+  <a href="https://www.instagram.com/unlucky_45_/">Instagram</a> ·
+  <a href="mailto:jogigana18@gmail.com">Email</a>
+</p>
 
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-%23d9ead3.svg?style=for-the-badge&logo=mlflow&logoColor=blue)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
----
+<img src="assets/focus.svg" width="100%" alt="I'm building interactive Python lessons, solving LeetCode problems in C++, studying data structures in Java and building apps with TypeScript and Flask." />
 
-## 📊 GitHub Stats:
+I’m learning how to train machine learning models in Python and use LLMs in web apps. I also write up the time and space complexity of my [C++ solutions](https://github.com/Gana9989/leetcode).
 
-![](https://github-readme-stats.shion.dev/api?username=Gana9989&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+<img src="assets/languages.svg" width="100%" alt="Languages across my public repositories, including C++, Java, TypeScript, HTML, Python, CSS, JavaScript and C." />
 
-![](https://streak-stats.demolab.com/?user=Gana9989&theme=dark&hide_border=false)
+<details>
+<summary>More tools I use</summary>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Gana9989&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- **Web development** · React, Node.js, Express, Flask, Next.js, Netlify and Vercel
+- **Data and visualization** · NumPy, pandas, SciPy, Spark, Matplotlib, Seaborn and Plotly
+- **Machine learning** · scikit-learn, TensorFlow, Keras, PyTorch and MLflow
+- **Databases** · SQL, MySQL, PostgreSQL, SQLite and MongoDB
+- **Development and automation** · Git, GitHub, n8n and Canva
 
----
+</details>
 
-[![](https://komarev.com/ghpvc/?username=Gana9989&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/projects.svg" width="100%" alt="Project timeline from my C++ and Java repositories in 2025 to Smart Campus and DataSteps in 2026." />
+
+| Project | What you'll find |
+| :--- | :--- |
+| [DataSteps](https://github.com/Gana9989/datasteps) | [Try 29 lessons](https://datasteps-learn.vercel.app/) with animated Python examples and challenges that check your answers. |
+| [Smart Campus](https://github.com/Gana9989/smart-campus-issues) | Students can report campus issues with photos and track how staff resolve them. |
+| [Java DSA](https://github.com/Gana9989/Java_DSA) | Java implementations of data structures, with examples using arrays and array lists. |
+| [Love Babbar DSA](https://github.com/Gana9989/love-babber-DSA) | My C++ solutions for binary search, sorting, strings and other practice problems. |
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<img src="assets/activity.svg" width="100%" alt="My GitHub contribution calendar for the past year. Larger dots show busier days." />
+
+<p align="center">
+  I’m open to collaborating on Python, machine learning and MERN projects.
+</p>
+
+<a href="mailto:jogigana18@gmail.com"><img src="assets/contact.svg" width="100%" alt="Email J.Gana Sai Surya at jogigana18@gmail.com" /></a>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jogi-gana-sai-surya-b6bb36315/">LinkedIn</a> ·
+  <a href="mailto:jogigana18@gmail.com">jogigana18@gmail.com</a>
+</p>
+
+<p align="center"><sub>J.Gana Sai Surya · Inspired by the <a href="https://www.gitskins.com/templates/wow">GitSkins Wow profile</a></sub></p>

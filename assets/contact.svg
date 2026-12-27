@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="212" viewBox="0 0 1000 212" role="img" aria-label="Get in touch with J.Gana Sai Surya">
+<rect width="998" height="210" x="1" y="1" rx="23" fill="#080d19" stroke="#363951"/>
+<style>
+  @media (prefers-reduced-motion:no-preference) {
+    .orbit { animation: wave 26s linear infinite; transform-origin:859px 106px }
+    @keyframes wave { to { transform: rotate(-360deg) } }
+  }
+</style>
+<g font-family="Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+  <text x="40" y="42" font-size="13" font-weight="bold" fill="#a3b6d2" letter-spacing="2.6">GET IN TOUCH</text>
+  <text x="40" y="84" font-size="26" font-weight="bold" fill="#e9efff">Let's build something together.</text>
+  <path d="M40 111H725" stroke="#34415b" stroke-dasharray="7 14"/>
+  <g transform="translate(41 147)" stroke="#91abff" fill="none" stroke-width="1.8">
+    <rect width="25" height="18" rx="3"/><path d="M2 3L12.5 11L23 3"/>
+  </g>
+  <text x="84" y="163" font-size="19" fill="#dde8ff">jogigana18@gmail.com</text>
+  <circle cx="859" cy="106" r="76" stroke="#5e7ad6" fill="#18233f"/>
+  <g class="orbit"><circle cx="859" cy="106" r="62" stroke="#7088cf" fill="none" stroke-dasharray="60 37.39"/><circle cx="921" cy="106" r="4" fill="#ff6693"/></g>
+  <path d="M828 104L886 80L869 135L852 116L873 94L846 111Z" stroke="#a8c0ff" stroke-linejoin="round" stroke-width="2.5" fill="#2a4075"/>
+</g>
+</svg>
