@@ -1,7 +1,7 @@
 <p align="center"><sub>WOW PROFILE · GANA9989 · LIVE</sub></p>
 
 <p align="center">
-  <img src="assets/profile.svg" width="100%" alt="Hello, world. I'm J.Gana Sai Surya, also known as Gana9989. I code in C++, Java and TypeScript." />
+  <a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg"><img src="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg" width="100%" alt="Hello, world. I'm J.Gana Sai Surya, also known as Gana9989. I code in C++, Java and TypeScript." /></a>
 </p>
 
 <p align="center">
@@ -19,11 +19,11 @@
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<img src="assets/focus.svg" width="100%" alt="I'm building interactive Python lessons, solving LeetCode problems in C++, studying data structures in Java and building apps with TypeScript and Flask." />
+<a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/focus.svg"><img src="assets/focus.svg" width="100%" alt="I'm building interactive Python lessons, solving LeetCode problems in C++, studying data structures in Java and building apps with TypeScript and Flask." /></a>
 
 I’m learning how to train machine learning models in Python and use LLMs in web apps. I also write up the time and space complexity of my [C++ solutions](https://github.com/Gana9989/leetcode).
 
-<img src="assets/languages.svg" width="100%" alt="Languages across my public repositories, including C++, Java, TypeScript, HTML, Python, CSS, JavaScript and C." />
+<a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/languages.svg"><img src="assets/languages.svg" width="100%" alt="Languages across my public repositories, including C++, Java, TypeScript, HTML, Python, CSS, JavaScript and C." /></a>
 
 <details>
 <summary>More tools I use</summary>
@@ -38,7 +38,7 @@ I’m learning how to train machine learning models in Python and use LLMs in we
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<img src="assets/projects.svg" width="100%" alt="Project timeline from my C++ and Java repositories in 2025 to Smart Campus and DataSteps in 2026." />
+<a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/projects.svg"><img src="assets/projects.svg" width="100%" alt="Project timeline from my C++ and Java repositories in 2025 to Smart Campus and DataSteps in 2026." /></a>
 
 | Project | What you'll find |
 | :--- | :--- |
@@ -49,7 +49,7 @@ I’m learning how to train machine learning models in Python and use LLMs in we
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<img src="assets/activity.svg" width="100%" alt="My GitHub contribution calendar for the past year. Larger dots show busier days." />
+<a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/activity.svg"><img src="assets/activity.svg" width="100%" alt="My public GitHub contribution calendar for the past year. Larger dots show busier days." /></a>
 
 <p align="center">
   I’m open to collaborating on Python, machine learning and MERN projects.
