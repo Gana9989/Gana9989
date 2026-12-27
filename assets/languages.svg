@@ -15,33 +15,33 @@
       <rect width="38" height="38" rx="9" fill="#ff578e" fill-opacity=".12" stroke="#ff578e" stroke-opacity=".42"/>
       <text x="19" y="25" fill="#ff578e" font-size="17" font-weight="bold" text-anchor="middle">C++</text>
       <text x="50" y="25" fill="#e7edf9" font-size="18" font-weight="bold">C++</text>
-      <text x="0" y="67" fill="#a1b2ce" font-size="14">27.5% of public code</text>
+      <text x="0" y="67" fill="#a1b2ce" font-size="14">27.3% of public code</text>
       <path d="M0 86H190" stroke="#1d283d" stroke-width="4"/>
-      <path class="share" d="M0 86h52.33" stroke="#ff578e" stroke-width="4"/>
+      <path class="share" d="M0 86h51.84" stroke="#ff578e" stroke-width="4"/>
     </g>
     <g transform="translate(276 138)">
       <rect width="38" height="38" rx="9" fill="#f2b551" fill-opacity=".12" stroke="#f2b551" stroke-opacity=".42"/>
       <text x="19" y="25" fill="#f2b551" font-size="17" font-weight="bold" text-anchor="middle">J</text>
       <text x="50" y="25" fill="#e7edf9" font-size="18" font-weight="bold">Java</text>
-      <text x="0" y="67" fill="#a1b2ce" font-size="14">26.3% of public code</text>
+      <text x="0" y="67" fill="#a1b2ce" font-size="14">26.1% of public code</text>
       <path d="M0 86H190" stroke="#1d283d" stroke-width="4"/>
-      <path class="share" d="M0 86h50.00" stroke="#f2b551" stroke-width="4"/>
+      <path class="share" d="M0 86h49.53" stroke="#f2b551" stroke-width="4"/>
     </g>
     <g transform="translate(508 138)">
       <rect width="38" height="38" rx="9" fill="#60aaff" fill-opacity=".12" stroke="#60aaff" stroke-opacity=".42"/>
       <text x="19" y="25" fill="#60aaff" font-size="17" font-weight="bold" text-anchor="middle">TS</text>
       <text x="50" y="25" fill="#e7edf9" font-size="18" font-weight="bold">TypeScript</text>
-      <text x="0" y="67" fill="#a1b2ce" font-size="14">13.9% of public code</text>
+      <text x="0" y="67" fill="#a1b2ce" font-size="14">13.8% of public code</text>
       <path d="M0 86H190" stroke="#1d283d" stroke-width="4"/>
-      <path class="share" d="M0 86h26.49" stroke="#60aaff" stroke-width="4"/>
+      <path class="share" d="M0 86h26.24" stroke="#60aaff" stroke-width="4"/>
     </g>
     <g transform="translate(740 138)">
       <rect width="38" height="38" rx="9" fill="#ff7557" fill-opacity=".12" stroke="#ff7557" stroke-opacity=".42"/>
       <text x="19" y="25" fill="#ff7557" font-size="17" font-weight="bold" text-anchor="middle">&lt;/&gt;</text>
       <text x="50" y="25" fill="#e7edf9" font-size="18" font-weight="bold">HTML</text>
-      <text x="0" y="67" fill="#a1b2ce" font-size="14">13.4% of public code</text>
+      <text x="0" y="67" fill="#a1b2ce" font-size="14">13.3% of public code</text>
       <path d="M0 86H190" stroke="#1d283d" stroke-width="4"/>
-      <path class="share" d="M0 86h25.55" stroke="#ff7557" stroke-width="4"/>
+      <path class="share" d="M0 86h25.31" stroke="#ff7557" stroke-width="4"/>
     </g>
     <g transform="translate(44 270)">
       <rect width="38" height="38" rx="9" fill="#66bdeb" fill-opacity=".12" stroke="#66bdeb" stroke-opacity=".42"/>
@@ -49,23 +49,23 @@
       <text x="50" y="25" fill="#e7edf9" font-size="18" font-weight="bold">Python</text>
       <text x="0" y="67" fill="#a1b2ce" font-size="14">8.0% of public code</text>
       <path d="M0 86H190" stroke="#1d283d" stroke-width="4"/>
-      <path class="share" d="M0 86h15.27" stroke="#66bdeb" stroke-width="4"/>
+      <path class="share" d="M0 86h15.12" stroke="#66bdeb" stroke-width="4"/>
     </g>
     <g transform="translate(276 270)">
       <rect width="38" height="38" rx="9" fill="#b998fd" fill-opacity=".12" stroke="#b998fd" stroke-opacity=".42"/>
       <text x="19" y="25" fill="#b998fd" font-size="17" font-weight="bold" text-anchor="middle">#</text>
       <text x="50" y="25" fill="#e7edf9" font-size="18" font-weight="bold">CSS</text>
-      <text x="0" y="67" fill="#a1b2ce" font-size="14">7.8% of public code</text>
+      <text x="0" y="67" fill="#a1b2ce" font-size="14">7.7% of public code</text>
       <path d="M0 86H190" stroke="#1d283d" stroke-width="4"/>
-      <path class="share" d="M0 86h14.83" stroke="#b998fd" stroke-width="4"/>
+      <path class="share" d="M0 86h14.70" stroke="#b998fd" stroke-width="4"/>
     </g>
     <g transform="translate(508 270)">
       <rect width="38" height="38" rx="9" fill="#f4d953" fill-opacity=".12" stroke="#f4d953" stroke-opacity=".42"/>
       <text x="19" y="25" fill="#f4d953" font-size="17" font-weight="bold" text-anchor="middle">JS</text>
       <text x="50" y="25" fill="#e7edf9" font-size="18" font-weight="bold">JavaScript</text>
-      <text x="0" y="67" fill="#a1b2ce" font-size="14">2.7% of public code</text>
+      <text x="0" y="67" fill="#a1b2ce" font-size="14">3.6% of public code</text>
       <path d="M0 86H190" stroke="#1d283d" stroke-width="4"/>
-      <path class="share" d="M0 86h5.07" stroke="#f4d953" stroke-width="4"/>
+      <path class="share" d="M0 86h6.81" stroke="#f4d953" stroke-width="4"/>
     </g>
     <g transform="translate(740 270)">
       <rect width="38" height="38" rx="9" fill="#9eb7ef" fill-opacity=".12" stroke="#9eb7ef" stroke-opacity=".42"/>
