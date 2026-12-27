@@ -1,7 +1,7 @@
 <p align="center"><sub>WOW PROFILE · GANA9989 · LIVE</sub></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg"><img src="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg" width="100%" alt="Hello, world. I'm J.Gana Sai Surya, also known as Gana9989. I code in C++, Java and TypeScript." /></a>
+  <a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg?v=2"><img src="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/profile.svg?v=2" width="100%" alt="Hello, world. I'm J.Gana Sai Surya, also known as Gana9989. I code in C++, Java and TypeScript." /></a>
 </p>
 
 <p align="center">
@@ -62,4 +62,4 @@ I’m learning how to train machine learning models in Python and use LLMs in we
   <a href="mailto:jogigana18@gmail.com">jogigana18@gmail.com</a>
 </p>
 
-<p align="center"><sub>J.Gana Sai Surya · Inspired by the <a href="https://www.gitskins.com/templates/wow">GitSkins Wow profile</a></sub></p>
+<p align="center"><sub>J.Gana Sai Surya</sub></p>
