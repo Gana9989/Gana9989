@@ -2,6 +2,7 @@
 import {execFileSync} from 'node:child_process'
 import {readFileSync, writeFileSync} from 'node:fs'
 import {strict as assert} from 'node:assert'
+import {signalRun} from './signal.mjs'
 
 const query = `query($login: String!, $after: String) {
   user(login: $login) {
@@ -122,49 +123,16 @@ const technology = panel('Languages I use', 'TECHNOLOGY STACK', 446, `    <style
     </style>
 ${stack}`, `Top languages by bytes across ${repos.length} public repositories, excluding forks.`)
 
-// A dot represents one day, with an independent radius for contribution count.
-const active = days.filter(d => d.contributionCount)
-const peak = Math.max(1, ...days.map(d => d.contributionCount))
-let longest = 0, run = 0
-for (const day of days) {
-  run = day.contributionCount ? run + 1 : 0
-  longest = Math.max(longest, run)
-}
-const grid = []
-let previousMonth = '', lastLabel = -100
-for (const [i,week] of weeks.entries()) {
-  const x = Math.round(92 + i * 852 / (weeks.length-1))
-  const month = week.contributionDays[0].date.slice(5,7)
-  const room = weeks[i+2]?.contributionDays[0].date.slice(5,7) === month
-  if (month !== previousMonth && x-lastLabel>46 && x<939 && (i>0 || room)) {
-    grid.push(label(x,148,'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[+month-1],14))
-    lastLabel = x
-  }
-  previousMonth = month
-  for (const {weekday,contributionCount:n} of week.contributionDays) {
-    const y = 174 + weekday*22
-    const r = n ? (3+4.4*Math.sqrt(n/peak)).toFixed(1) : '1.8'
-    const color = !n ? '#242e45' : n<3 ? '#556fae' : n<8 ? '#769afa' : n<15 ? '#b1bbff' : '#ff6995'
-    grid.push(`<circle cx="${x}" cy="${y}" r="${r}" fill="${color}"${n===peak?' class="peak"':''}/>`)
-  }
-}
-const activity = panel(`${totalContributions} contributions in the last year`, 'GITHUB ACTIVITY', 405, `    <style>
-      @media (prefers-reduced-motion:no-preference) {
-        .peak { animation: pulse 3.2s ease-in-out infinite }
-        @keyframes pulse { 50% { opacity:.56 } }
-      }
-    </style>
-    ${label(40,201,'Mon')}${label(40,245,'Wed')}${label(40,289,'Fri')}
-    ${grid.join('\n    ')}
-    <path d="M40 336H960" stroke="#222e46"/>`, `${active.length} active days    ·    Longest streak of ${longest} days    ·    Busiest day with ${peak} contributions`)
+const activity = signalRun(weeks, repos.length)
 
 // Avoid date-only commits. Rebuild at least once a week as the calendar moves.
-const cards = {banner:hero, languages:technology, activity}
+// Design pushes update only the activity panel. Scheduled and manual runs still refresh all counts.
+const cards = process.env.GITHUB_EVENT_NAME === 'push' ? {activity} : {banner:hero, languages:technology, activity}
 const withoutDate = s => s.replace(/\b\d{2} [a-z]{3} \d{4}\b/gi, '')
 const weekStart = weeks.at(-1).contributionDays[0].date
 const marker = `<!-- Week of ${weekStart} -->`
 cards.activity = cards.activity.replace('</svg>', marker+'\n</svg>')
-const sameData = s => withoutDate(s).replace(/ +<circle [^>]*fill="#242e45"\/>\n/g, '')
+const sameData = s => withoutDate(s).replace(/"today":"[0-9-]+"/g, '')
 const changed = Object.entries(cards).some(([name,svg]) => {
   const old = readFileSync('assets/'+name+'.svg','utf8')
   return sameData(old) !== sameData(svg)
@@ -172,4 +140,4 @@ const changed = Object.entries(cards).some(([name,svg]) => {
 if (changed) {
   for (const [name,svg] of Object.entries(cards)) writeFileSync('assets/'+name+'.svg',svg)
 }
-console.log({date, stars, repositories:repos.length, totalContributions, activeDays: active.length, longest, peak})
+console.log({date, stars, repositories:repos.length, totalContributions, activeDays: days.filter(d => d.contributionCount).length})

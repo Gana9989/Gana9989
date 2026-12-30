@@ -47,7 +47,7 @@ I’m learning how to train machine learning models in Python and use LLMs in we
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<a href="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/activity.svg"><img src="assets/activity.svg" width="100%" alt="My public GitHub contribution calendar for the past year. Larger dots show busier days." /></a>
+<a href="https://gana9989.github.io/Gana9989/"><img src="https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/activity.svg?signal-run=1" width="100%" alt="Play Signal Run on my GitHub contribution grid. Steer with the up and down arrows or drag the ship to collect active days." /></a>
 
 <p align="center">
   I’m open to collaborating on Python, machine learning and MERN projects.
