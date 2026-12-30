@@ -9,7 +9,7 @@ const powers = [
   ['Slow time','Fly 25% slower for more time to steer.','#f4aa32'],
   ['Autopilot','Collect every third tile automatically.','#ffe843']
 ]
-const source = 'https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/activity.svg'
+const source = 'https://raw.githubusercontent.com/Gana9989/Gana9989/refs/heads/main/assets/signal-run.svg'
 const months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
 const clamp = (x, a, b) => Math.max(a, Math.min(b,x))
 const pad = (x,len=2) => String(x).padStart(len,'0')

@@ -127,11 +127,11 @@ const activity = signalRun(weeks, repos.length)
 
 // Avoid date-only commits. Rebuild at least once a week as the calendar moves.
 // Design pushes update only the activity panel. Scheduled and manual runs still refresh all counts.
-const cards = process.env.GITHUB_EVENT_NAME === 'push' ? {activity} : {banner:hero, languages:technology, activity}
+const cards = process.env.GITHUB_EVENT_NAME === 'push' ? {} : {banner:hero, languages:technology}
 const withoutDate = s => s.replace(/\b\d{2} [a-z]{3} \d{4}\b/gi, '')
 const weekStart = weeks.at(-1).contributionDays[0].date
 const marker = `<!-- Week of ${weekStart} -->`
-cards.activity = cards.activity.replace('</svg>', marker+'\n</svg>')
+cards['signal-run'] = activity.replace('</svg>', marker+'\n</svg>')
 const sameData = s => withoutDate(s).replace(/"today":"[0-9-]+"/g, '')
 const changed = Object.entries(cards).some(([name,svg]) => {
   const old = readFileSync('assets/'+name+'.svg','utf8')
