@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050710">
+<title>Signal Run · Gana9989</title>
+<meta name="description" content="Fly through Gana9989’s GitHub contribution calendar. Collect every green tile to score a perfect run.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23be56ff' d='M0 20 18 6 40 20 18 34Z'/%3E%3Ccircle cx='23' cy='20' r='10' fill='%2306f1fc'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./signal.css">
+<script id="snapshot" type="application/json">{"today":"2026-12-30","repoCount":15,"days":[["2026-02-14",8],["2026-02-15",8],["2026-08-15",1],["2026-08-29",11],["2026-09-02",7],["2026-11-23",4],["2026-11-24",17],["2026-11-25",13],["2026-11-26",8],["2026-11-27",4],["2026-11-28",4],["2026-11-29",6],["2026-11-30",1],["2026-12-01",4],["2026-12-09",6],["2026-12-10",4],["2026-12-11",2],["2026-12-12",2],["2026-12-13",4],["2026-12-15",2],["2026-12-16",4],["2026-12-17",32],["2026-12-18",13],["2026-12-19",2],["2026-12-22",17],["2026-12-23",4],["2026-12-24",2],["2026-12-25",2],["2026-12-26",6],["2026-12-27",40],["2026-12-28",4],["2026-12-29",7],["2026-12-30",9]]}</script>
+<script src="./game.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg id="logo" role="img" aria-label="Signal Run" viewBox="0 0 61 9"></svg></h1>
+    <a class="pilot" href="https://github.com/Gana9989" aria-label="Back to Gana9989’s GitHub profile">
+      <img id="avatar" alt="" width="34" height="34" src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAGAAYAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APO8D0FGB6Ciisj3rBgegowPQUUUBYMD0FJgegpSQBk1BPcrEdoG5v5U7ETnGCvInwPQU0si4zgEnA96pC6cKf756k9vpUSSusnmfebsWpqLOaWLh0NPA9BS4HoKpLeMx+bao9dpNW0dZBlTkeuMUrW3N4VYT+EdgegpMDHQUtB6UjUKKKKACiimSAshw5QjvTE3ZFW6kXfgKQ3rmq1K5YudxJPvSVokePVm5ybCijNGaZkB6VetpC6/Tiq62rtYvd/8s1lWL6kgn9MD86S3OH5dkB43DpUy1R0YebhP1NGjtSDgYyT7mlNZnrBRRRQAUUUUAUp4GB3qOpxtHP41DAI2uYhMxWIuN5Azhc8/pWnUVno97ql6YbaEEk5J/hXPqatPuediaKj70TS1Dw5I3n3UG0xkqIljOSxZgAT2AIyeOOlWx4Ju7mbZEFjt4sRmRvvSN/E2PTOcewrstL0ddLsbaISStsUb0dyVz1JA6DB54rXznms+dmapLqcJrHhL9zbWOnp5s5ILSuABGoBHJA7/AI9K5b7HNYzvBMhVxw6N1Br1fVrpbPTJ5iG4Q4IIGD2615aztIxd2LMxyWJySaE2zpoU1zXG0UUVR2BRRRSAKKKguJvKXA++entT3JnJQTkxZLqONwpyTnnHavUvDkFlDo0JsZBLHJ8zSYwWbvkdvTHtXjprofCviM6JdGGclrKU/OOuw/3h/WnKGmh5rxLnLXY9VPasHxBqTaHHHLbYaSVseSzYUjuf8+tazXMckUMkLq6uykFTkEHvXmOoX0mo3slzI5Yufl9l7AVkkdFOHOzX1rxMNX05LYWxifeGY7sjgHp+dc9S0lXY6oxUVZBR2oo7UFB2oo7UUAI7BELHoKzJHMjlm7/pVm9f7sYPuaqCtIo83F1Ly5F0CiiiqOQ1dK8Q3ukjyo2EtsTkwydPqO4P0pqTxzyymGHyYwfkTduwPTOBWZVi0fbLt7MKiS6nRhqjjNLoXqKKKg9UKD0oooAKKTcPUU2SQJGzZHApoTaWrKFwd07keuKjFGfegEetaI8SUuaTYUUZHrRketMkTpTlbYwb0OaTI3dRQeeOOaBp2ehrUUmR6il3D1FYnuXCik3D1H50Ej1FAz//2Q==">
+      @Gana9989
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13 13 3M4 3H13V12"/></svg>
+    </a>
+  </header>
+  <section id="panel" aria-label="Signal Run arcade">
+    <div class="hud">
+      <div><div class="key">Score</div><strong id="score">000</strong><small id="target"></small></div>
+      <div><div class="key">Days caught</div><strong id="caught">00</strong><small id="count"></small></div>
+      <div><div class="key">Streak</div><strong id="chain">00</strong></div>
+      <div class="best"><div class="key">Personal best</div><strong id="best">000</strong></div>
+    </div>
+    <div id="arena">
+      <canvas id="sky" tabindex="0" aria-label="Seven lanes from Sunday to Saturday. Use up and down or drag to collect green tiles." aria-describedby="goal"></canvas>
+      <div class="overlay" id="overlay" hidden>
+        <div class="key" id="summary"></div>
+        <h2 id="result"></h2>
+        <p id="detail"></p>
+        <button class="go" id="again">Resume</button>
+      </div>
+    </div>
+    <div class="dock">
+      <div class="help" id="goal"><b>Collect the green tiles.</b> Each point is a contribution.</div>
+      <div class="actions">
+        <button type="button" id="reset" title="Restart (R)" aria-label="Restart run" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/></svg>
+        </button>
+        <button class="go" id="start"><span class="triangle"></span>Start run</button>
+      </div>
+    </div>
+  </section>
+  <section class="extras" aria-label="Game settings">
+    <div class="equip">
+      <div class="key" id="powers-label">Choose a power-up</div>
+      <div id="powers" role="group" aria-labelledby="powers-label">
+        <button aria-pressed="true" style="--accent:#54a9ff"><i>TS</i>TypeScript</button>
+        <button aria-pressed="false" style="--accent:#ff5a95"><i>C</i>C++</button>
+        <button aria-pressed="false" style="--accent:#f4aa32"><i>J</i>Java</button>
+        <button aria-pressed="false" style="--accent:#ffe843"><i>JS</i>JavaScript</button>
+      </div>
+      <p id="explain" aria-live="polite"></p>
+    </div>
+    <div class="controls">
+      <div class="key">Controls</div>
+      <p><kbd>↑</kbd> <kbd>↓</kbd> Steer <span class="line"></span> <kbd>Space</kbd> Pause</p>
+      <p>Or tap and drag between lanes.</p>
+    </div>
+  </section>
+  <footer>
+    <span><span class="light"></span><span id="season">GitHub activity</span></span>
+    <span id="range"></span>
+  </footer>
+  <div class="sr" role="status" id="status"></div>
+</main>
+</body>
+</html>
