@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="246" viewBox="0 0 960 246" role="img" aria-labelledby="title desc">
+<title id="title">Signal Run · December circuit</title>
+<desc id="desc">Pick a lane at each gate. Collect 100 points with at most two lane changes. Each tile is one day on my GitHub contribution graph.</desc>
+<defs>
+  <clipPath id="helmet"><circle r="18"/></clipPath>
+  <pattern id="flag" width="12" height="12" patternUnits="userSpaceOnUse"><path fill="#899fc9" d="M0 0H6V6H0ZM6 6H12V12H6Z"/></pattern>
+</defs>
+<style>
+  @media (prefers-reduced-motion:no-preference) {
+    #engine {animation:burn .28s ease-in-out infinite alternate}
+    #lane {animation:dash 1.4s linear infinite}
+    @keyframes burn {to{transform:scaleX(.82);opacity:.6}}
+    @keyframes dash {to{stroke-dashoffset:-24}}
+  }
+</style>
+<rect width="960" height="246" rx="20" fill="#050710"/>
+<g font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-weight="bold">
+  <text x="25" y="36" fill="#05e6ff" font-size="19" letter-spacing="2">SIGNAL RUN <tspan fill="#8ca4c6">/ DEC 2026</tspan></text>
+  <text x="936" y="36" text-anchor="end" fill="#ffe34a" font-size="19" letter-spacing="1">TARGET 100 PTS</text>
+  <path d="M25 51H935" stroke="#1e293e"/>
+  <path id="lane" d="M96 157L131 121H921M96 157L131 193H921" stroke="#3385a0" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+  <rect x="923" y="91" width="12" height="132" fill="url(#flag)"/>
+  <g text-anchor="middle">
+  <text x="64" y="116" fill="#56eeff" letter-spacing="1.5" font-size="18">UPPER</text>
+  <text x="64" y="211" fill="#d3a0ff" letter-spacing="1.5" font-size="18">LOWER</text>
+  <g transform="translate(75 157)">
+    <g id="engine" stroke="#00dcff" stroke-linecap="round" stroke-width="3.5"><path d="M-48 -6h13M-54 0h16M-43 6h8"/></g>
+    <path fill="#bf4dff" d="M-32 0L-12 -16L26 0L-12 16Z"/><path fill="#6941dc" d="M-32 0H-8L-12 16Z"/>
+    <circle r="20" fill="#00ebff"/><image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAGAAYAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APO8D0FGB6Ciisj3rBgegowPQUUUBYMD0FJgegpSQBk1BPcrEdoG5v5U7ETnGCvInwPQU0si4zgEnA96pC6cKf756k9vpUSSusnmfebsWpqLOaWLh0NPA9BS4HoKpLeMx+bao9dpNW0dZBlTkeuMUrW3N4VYT+EdgegpMDHQUtB6UjUKKKKACiimSAshw5QjvTE3ZFW6kXfgKQ3rmq1K5YudxJPvSVokePVm5ybCijNGaZkB6VetpC6/Tiq62rtYvd/8s1lWL6kgn9MD86S3OH5dkB43DpUy1R0YebhP1NGjtSDgYyT7mlNZnrBRRRQAUUUUAUp4GB3qOpxtHP41DAI2uYhMxWIuN5Azhc8/pWnUVno97ql6YbaEEk5J/hXPqatPuediaKj70TS1Dw5I3n3UG0xkqIljOSxZgAT2AIyeOOlWx4Ju7mbZEFjt4sRmRvvSN/E2PTOcewrstL0ddLsbaISStsUb0dyVz1JA6DB54rXznms+dmapLqcJrHhL9zbWOnp5s5ILSuABGoBHJA7/AI9K5b7HNYzvBMhVxw6N1Br1fVrpbPTJ5iG4Q4IIGD2615aztIxd2LMxyWJySaE2zpoU1zXG0UUVR2BRRRSAKKKguJvKXA++entT3JnJQTkxZLqONwpyTnnHavUvDkFlDo0JsZBLHJ8zSYwWbvkdvTHtXjprofCviM6JdGGclrKU/OOuw/3h/WnKGmh5rxLnLXY9VPasHxBqTaHHHLbYaSVseSzYUjuf8+tazXMckUMkLq6uykFTkEHvXmOoX0mo3slzI5Yufl9l7AVkkdFOHOzX1rxMNX05LYWxifeGY7sjgHp+dc9S0lXY6oxUVZBR2oo7UFB2oo7UUAI7BELHoKzJHMjlm7/pVm9f7sYPuaqCtIo83F1Ly5F0CiiiqOQ1dK8Q3ukjyo2EtsTkwydPqO4P0pqTxzyymGHyYwfkTduwPTOBWZVi0fbLt7MKiS6nRhqjjNLoXqKKKg9UKD0oooAKKTcPUU2SQJGzZHApoTaWrKFwd07keuKjFGfegEetaI8SUuaTYUUZHrRketMkTpTlbYwb0OaTI3dRQeeOOaBp2ehrUUmR6il3D1FYnuXCik3D1H50Ej1FAz//2Q==" x="-18" y="-18" width="36" height="36" clip-path="url(#helmet)"/>
+  </g>
+  <text x="204" y="76" font-size="17" fill="#9eb3d4" letter-spacing="2">01</text>
+  <g transform="translate(204 121)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#102337" stroke="#24415c" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#bcd3ef">+4</text>
+    <text y="21" font-size="15" fill="#bcd3ef" font-weight="normal" letter-spacing="1">DEC 16</text>
+  </g>
+  <g transform="translate(204 193)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#102337" stroke="#24415c" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#bcd3ef">+2</text>
+    <text y="21" font-size="15" fill="#bcd3ef" font-weight="normal" letter-spacing="1">DEC 24</text>
+  </g>
+  <text x="335" y="76" font-size="17" fill="#9eb3d4" letter-spacing="2">02</text>
+  <g transform="translate(335 121)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#137548" stroke="#4ee996" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#f4fff6">+32</text>
+    <text y="21" font-size="15" fill="#f4fff6" font-weight="normal" letter-spacing="1">DEC 17</text>
+  </g>
+  <g transform="translate(335 193)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#102337" stroke="#24415c" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#bcd3ef">+2</text>
+    <text y="21" font-size="15" fill="#bcd3ef" font-weight="normal" letter-spacing="1">DEC 25</text>
+  </g>
+  <text x="466" y="76" font-size="17" fill="#9eb3d4" letter-spacing="2">03</text>
+  <g transform="translate(466 121)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#09513e" stroke="#189567" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#b7ffd4">+13</text>
+    <text y="21" font-size="15" fill="#b7ffd4" font-weight="normal" letter-spacing="1">DEC 18</text>
+  </g>
+  <g transform="translate(466 193)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#0d3437" stroke="#176759" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#9af7d1">+6</text>
+    <text y="21" font-size="15" fill="#9af7d1" font-weight="normal" letter-spacing="1">DEC 26</text>
+  </g>
+  <text x="597" y="76" font-size="17" fill="#9eb3d4" letter-spacing="2">04</text>
+  <g transform="translate(597 121)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#102337" stroke="#24415c" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#bcd3ef">+2</text>
+    <text y="21" font-size="15" fill="#bcd3ef" font-weight="normal" letter-spacing="1">DEC 19</text>
+  </g>
+  <g transform="translate(597 193)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#137548" stroke="#4ee996" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#f4fff6">+40</text>
+    <text y="21" font-size="15" fill="#f4fff6" font-weight="normal" letter-spacing="1">DEC 27</text>
+  </g>
+  <text x="728" y="76" font-size="17" fill="#9eb3d4" letter-spacing="2">05</text>
+  <g transform="translate(728 121)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#09513e" stroke="#189567" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#b7ffd4">+17</text>
+    <text y="21" font-size="15" fill="#b7ffd4" font-weight="normal" letter-spacing="1">DEC 22</text>
+  </g>
+  <g transform="translate(728 193)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#102337" stroke="#24415c" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#bcd3ef">+4</text>
+    <text y="21" font-size="15" fill="#bcd3ef" font-weight="normal" letter-spacing="1">DEC 28</text>
+  </g>
+  <text x="859" y="76" font-size="17" fill="#9eb3d4" letter-spacing="2">06</text>
+  <g transform="translate(859 121)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#102337" stroke="#24415c" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#bcd3ef">+4</text>
+    <text y="21" font-size="15" fill="#bcd3ef" font-weight="normal" letter-spacing="1">DEC 23</text>
+  </g>
+  <g transform="translate(859 193)">
+    <rect x="-52" y="-31" width="104" height="62" rx="10" fill="#0d3437" stroke="#176759" stroke-width="1.5"/>
+    <text y="1" font-size="28" fill="#9af7d1">+7</text>
+    <text y="21" font-size="15" fill="#9af7d1" font-weight="normal" letter-spacing="1">DEC 29</text>
+  </g>
+  </g>
+</g>
+</svg>
