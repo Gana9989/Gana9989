@@ -141,12 +141,12 @@
     <g transform="translate(12 7)"><path fill="#f7df1e" d="M0 0h23v23H0z"/><text x="3" y="19" font-size="15" fill="#181811" font-weight="900">JS</text></g>
     <text x="45" y="25" font-size="15" fill="#e2eaf7" font-weight="bold">JavaScript</text>
   </g>
-  <text x="36" y="451" font-size="13" fill="#8da1bf" >Pick a lane and collect points right here on my profile.</text>
+  <text x="36" y="451" font-size="13" fill="#8da1bf" >Fly through my contribution grid and collect every active day.</text>
   <g transform="translate(807 425)">
     <rect width="157" height="36" rx="18" fill="#09232e" stroke="#148aa1"/>
     <path d="M18 11L29 18L18 25Z" fill="#00ecff"/>
     <text x="40" y="23" font-size="15" fill="#56eaff" letter-spacing="1.6" font-weight="bold">PLAY NOW</text>
-    <path d="M129 15L136 22L143 15" stroke="#4beaff" fill="none" stroke-width="1.6"/>
+    <path d="M131 23L141 13M131 13H141V23" stroke="#4beaff" fill="none" stroke-width="1.6"/>
   </g>
 </g>
 <!-- Week of 2026-12-27 -->

@@ -108,12 +108,12 @@ export function signalRun(weeks, repoCount) {
   ${stats}
   ${text(36,394,'POWER-UPS',13,'#a0b3cc')}
   ${powers}
-  ${text(36,451,'Pick a lane and collect points right here on my profile.',13,'#8da1bf')}
+  ${text(36,451,'Fly through my contribution grid and collect every active day.',13,'#8da1bf')}
   <g transform="translate(807 425)">
     <rect width="157" height="36" rx="18" fill="#09232e" stroke="#148aa1"/>
     <path d="M18 11L29 18L18 25Z" fill="#00ecff"/>
     ${text(40,23,'PLAY NOW',15,'#56eaff','letter-spacing="1.6" font-weight="bold"')}
-    <path d="M129 15L136 22L143 15" stroke="#4beaff" fill="none" stroke-width="1.6"/>
+    <path d="M131 23L141 13M131 13H141V23" stroke="#4beaff" fill="none" stroke-width="1.6"/>
   </g>
 </g>
 </svg>\n`
